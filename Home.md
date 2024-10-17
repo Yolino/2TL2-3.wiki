@@ -62,7 +62,7 @@ Le système doit pouvoir sauvegarder :
 Le système doit absolument pouvoir sauvegarder les données de manière automatique comme les réservations ou les commandes. Pour éviter tous soucis, si l’ordinateur plante.
 
 ## Charte graphique / ergonomie : 
-Chef Gaston Gourmet a besoin d’une application simple et élégante, de pour visualiser simplement le plan de sa salle et de pouvoir savoir en un coup d'œil si les tables sont libres, réservées ou occupées. Il lui faudrait aussi des boutons gros et clairs afin de ne pas perdre de temps.
+Chef Gaston Gourmet a besoin d’une application simple et élégante, de pour visualiser simplement le plan de sa salle et de pouvoir savoir en un coup d'œil si les tables sont libres, réservées ou occupées. Il lui faudrait des boutons gros et clairs afin de ne pas perdre de temps. Pour le design de l'application, le Chef demande une application élégante et classique dans les tons de noir et blanc.
 
 
 
