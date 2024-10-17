@@ -77,3 +77,4 @@ Le projet est prévu sur une période de cinq mois, par itération de deux semai
 Lors de la prochaine entrevue, nous présenterons au client une ébauche de la gestion des réservations avec une interface basique.
 
 
+##  Conversation avec le client:
