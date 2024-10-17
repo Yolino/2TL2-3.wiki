@@ -1,6 +1,6 @@
 # Cahier des charges : 
 
-## # Présentation du client :
+## Présentation du client :
 Chef Gaston Gourmet, c’est le chef de La Bonne Fourchette, un restaurant où l’on sert des plats raffinés avec passion et soin. Son objectif est de créer une expérience chaleureuse et accueillante pour chacun de ses clients, afin de les faire sentir comme chez eux.
 
 ## Présentation du projet : 
