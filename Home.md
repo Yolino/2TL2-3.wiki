@@ -79,3 +79,6 @@ Lors de la prochaine entrevue, nous présenterons au client une ébauche de la g
 
 ##  Conversation avec le client:
 https://chatgpt.com/share/67115ba4-abb0-8007-9176-bf9aa2eb355e
+
+## Diagramme UML:
+![Classe UML](https://github.com/user-attachments/assets/a13fa0d6-1c40-45c1-b1ec-7905ab8a3d62)
