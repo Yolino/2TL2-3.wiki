@@ -35,8 +35,8 @@ Le plan interactif des tables avec indication des réservations en temps réel e
 ### Gestion utilisateurs et des accès (moyennement élevée) : 
 Nécessaire afin de pouvoir gérer des annulations ou des ajouts de réservation.
 
-### Interface simple et ergonomique (faible) : 
-L’utilisateur doit être facile à utiliser et fluide.
+### Modification d'interface (faible) : 
+L’utilisateur voudrait pouvoir modifier la disposition de ses tables quand il le souhaite.
 
 ### Tableau de bord et statistiques (faible) :  
 C’est un bonus qui permet d’avoir un aperçu global de l’activité du restaurant, mais n’est pas essentiel au bon fonctionnement du restaurant.
@@ -52,9 +52,6 @@ L’interface ne doit pas être trop lourde et doit aller vite et bien comme une
 L’interface soit accessible sur un seul écran : 
 L’utilisateur ne veut pas commencer à jongler entre les fenêtres pour gérer son restaurant, il vaut que tout soit sur une seule et même fenêtre.
 
-L’interface doit pouvoir être personnalisable : 
-L’utilisateur voudrait pouvoir modifier la disposition de ses tables quand il le souhaite.
-
 La sécurité de l’interface doit être simple : 
 Il voudrait que l’accès soit sécurisé comme l’administration ou les suppressions de données.
 
@@ -64,8 +61,6 @@ Le système doit absolument pouvoir sauvegarder les données de manière automat
 ## Charte graphique / ergonomie : 
 Chef Gaston Gourmet a besoin d’une application simple et élégante, de pour visualiser simplement le plan de sa salle et de pouvoir savoir en un coup d'œil si les tables sont libres, réservées ou occupées. Il lui faudrait des boutons gros et clairs afin de ne pas perdre de temps. Pour le design de l'application, le Chef demande une application élégante et classique dans les tons de noir et blanc avec des pointes d'or.
 
-
-
 ## Enveloppe Budgétaire : 
 Le prestataire et le client se sont mis d’accord sur une enveloppe de 28 000€. Cette enveloppe inclut 20 000€ pour le développement de l'application, 5 000 € pour les tests et l'optimisation et 3 000 € pour la formation et l'installation.
 En plus de cela, il y aura 500€ par mois pour la maintenance.
@@ -74,10 +69,12 @@ En plus de cela, il y aura 500€ par mois pour la maintenance.
 Le projet est prévu sur une période de cinq mois, par itération de deux semaines. Pour chaque itération, il y aura une démonstration de l’avancement du projet et il y aura des ajustements en fonction des demandes du client.
 
 ## Prototype / MVP : 
-Lors de la prochaine entrevue, nous présenterons au client une ébauche de la gestion des réservations avec une interface basique.
+Lors de la prochaine entrevue, nous présenterons au client une ébauche de la gestion des réservations. 
+En ouvrant un fichier JSON, avec des tables dedans, une demande sera alors faite, demandant au client quelle table il souhaite réserver. 
+Celui-ci entre un numéro et le programme vérifie le statut de la table pour vérifier si elle est prise. Si celle-ci est occupée, il demandera au client une nouvelle table. Si elle n'est pas occupée, il pourra donc entrer ses informations. 
+Pour finir, le fichier JSON sera mis à jour.
 
-
-##  Conversation avec le client:
+##  Conversation avec le client :
 https://chatgpt.com/share/67115ba4-abb0-8007-9176-bf9aa2eb355e
 
 ## Diagramme UML:
