@@ -36,7 +36,7 @@
 
 * POST : initialise le numéro de la commande et son status
 
-## add_plat(self, plat : Plat.name_plat)
+## add_plat(self, plat = Plat.name_plat : str)
 
 * PRE : la méthode va chercher les informations comme le numéro de la commande qui est initialisé dans cette classe et ainsi que le nom du plat 
        (c'est une chaine de caractère) dans la base de donnée des plats.
@@ -45,7 +45,7 @@
 
 * RAISES : ERROR si le plat n'existe pas dans la classe Plats
 
-## delete_plat(self ,plat : Plat.name_plat)
+## delete_plat(self ,plat = Plat.name_plat : str)
 
 * PRE : la méthode va chercher les informations comme le numéro de la commande qui est initialisé dans cette classe et ainsi que le nom du plat 
        (c'est une chaine de caractère) dans la base de donnée des plats.
@@ -54,7 +54,7 @@
 
 * RAISES : ERROR si le plat n'existe pas dans la commande
 
-## modify_plat(self, plat : Plat.name_plat)
+## modify_plat(self, plat = Plat.name_plat : str)
 
 * PRE : la méthode va chercher les informations comme le numéro de la commande qui est initialisé dans cette classe et ainsi que le nom du plat 
        (c'est une chaine de caractère) dans la base de donnée des plats.
