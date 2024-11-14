@@ -13,21 +13,21 @@
 
 * POST : retourne la table qui sera enregistrer dans la base de données (JSON ou SQLITE) associé aux tables
 
-* RAISES  : ERROR si la table existe déjà
+* RAISES  : ValueError si la table existe déjà
 
 ## delete_table(self)
 * PRE : la méthode va chercher les informations comme le numéro qui identifie la table qui est disponible dans sa classe
 
 * POST : suprime la table de la base de données (JSON ou SQLITE) associé aux tables
 
-* RAISES  : ERROR si la table n'existe pas
+* RAISES  : ValueError si la table n'existe pas
 
 ## is_available(self)
 * PRE : la méthode va chercher les informations comme le numéro qui identifie la table qui est disponible dans sa classe
 
 * POST : retourne 'True' ou 'False' si la table est disponible ou non 
 
-* RAISES  : ERROR si la table n'existe pas
+* RAISES  : ValueError si la table n'existe pas
 
 # Order ()
 
@@ -44,7 +44,7 @@
 
 * POST : ajoute le plat dans la base de données (JSON ou SQLITE) associé aux commandes 
 
-* RAISES : ERROR si le plat n'existe pas dans la classe Plats
+* RAISES : ValueError si le plat n'existe pas dans la classe Plats
 
 ## delete_plat(self ,plat = Plat.name_plat : str)
 
@@ -53,7 +53,7 @@
 
 * POST : supprime le plat dans la base de données (JSON ou SQLITE) associé aux commandes 
 
-* RAISES : ERROR si le plat n'existe pas dans la commande
+* RAISES : ValueError si le plat n'existe pas dans la commande
 
 ## modify_plat(self, plat = Plat.name_plat : str)
 
@@ -62,4 +62,4 @@
 
 * POST : modifie le plat en fonction des préférences du client (allergènes ?) dans la base de données (JSON ou SQLITE) associé aux commandes
 
-* RAISES : ERROR si le plat n'existe pas dans la commande
+* RAISES : ValueError si le plat n'existe pas dans la commande
