@@ -1,6 +1,6 @@
 # Client
 
-## __init__(self, lname:str, fname:str, phone_number:str)
+## \_\_init_\_\(self, lname:str, fname:str, phone_number:str)
 
 * PRE : lname, fname, phone_number sont des chaines de caractères.
 * POST : l'objet Client possède un numéro d'identification et sera un dictionnaire vide contenant les informations personnelles (nom, prénom, numéro de télephone)
