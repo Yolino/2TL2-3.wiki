@@ -11,18 +11,18 @@
 
 * PRE : client est un dictionnaire dont les clés sont : "idclient", "lname", "fname", "phone_number" toutes correspondant à une chaine de caractère.
 * POST : Si le client n'existe pas, la fonction create_client() est initialisée à vide. S'il manque une information, elle sera laissée à vide. Retourne client.
-* RAISES : Error si le client existe déjà / TypeError si client, n'est pas un dictionnaire ou ne correspond pas.
+* RAISES : ValueError si le client existe déjà. TypeError si client n'est pas un dictionnaire ou si ses valeurs ne sont pas de type chaîne de caractères.
 
 ## remove_client(client: dict[str])
 
 * PRE : client est un dictionnaire dont les clés sont : "idclient", "lname", "fname", "phone_number" toutes correspondant à une chaine de caractère.
 * POST : Permet la suppression du client
-* RAISES : Error si le client n'existe pas, mais ne l'initialise pas.
+* RAISES : ValueError si le client n'existe pas dans la base de données. TypeError si client n'est pas un dictionnaire avec les clés et types attendus.
 
 ## modify_reserv(client: dict[str])
 * PRE : client est un dictionnaire dont les clés sont : "idclient", "lname", "fname", "phone_number" toutes correspondant à une chaine de caractère.
 * POST : Retourne la modification du client, comme l'ajout d'un numéro de téléphone. Si le client n'existe pas, la fonction create_client() est alors appelé et les informations fournies permettront la création d'un client.
-* RAISES : Si le client n'existe pas, TypeError. Si la modification est un entier ERROR.
+* RAISES : ValueError si le client n'existe pas. TypeError si client n'est pas un dictionnaire ou si une modification est d'un type inattendu (ex : un entier pour le numéro de téléphone).
 
 
 
@@ -36,16 +36,16 @@
 
 * PRE : réservation est un dictionnaire vide dont les clés sont : idtable, date, nbrepeople, hours, statut, table et les informations du client sous format de dictionnaire.
 * POST : Retourne la table complète avec les informations du client et celles supplémentaire. Si la table n'est pas créée, la fonction create_table dans la classe Table est appelée afin de créer une table et poursuivre la réservation.
-* RAISES : TypeError si la table n'existe pas, elle est d'abord créée puis les informations sont ajoutées. ERROR, si le client n'existe pas, la fonction create_client() est joué pour créer le client et confirmer la réservation. 
+* RAISES : ValueError si la table n'existe pas. TypeError si table n'est pas un entier. ValueError si le client n'existe pas. 
 
 ## cancel(self, table: Tables.number_table: int):
 
 * PRE : réservation est un dictionnaire vide dont les clés sont : idtable, date, nbrepeople, hours, statut, table et les informations du client sous format de dictionnaire.
 * POST : Permet la suppression de la réservation à la table en fonction de son id.
-* RAISES : TypeError si la table ou le client n'existe pas. 
+* RAISES : ValueError si la table ou le client n'existe pas. TypeError si table n'est pas un entier.
 
 ## modify(self, table: Tables.number_table: int):
 
 * PRE : réservation est un dictionnaire vide dont les clés sont : idtable, date, nbrepeople, hours, statut, table et les informations du client sous format de dictionnaire.
 * POST : Permet la modification de données de la table grâce à son id. Et ensuite met à jour dans le fichier JSON avec les informations changées.
-* RAISES : TypeError mauvais format de données (EX : un str pour l'heure), table ou client non-existant.
+* RAISES : TypeError si les données sont d'un type incorrect (ex : chaîne pour l'heure), ou si table n'est pas un entier. ValueError si la table ou le client n'existe pas.
