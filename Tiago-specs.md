@@ -1,3 +1,4 @@
+[Lien du code avec les specs](https://github.com/Yolino/2TL2-3/blob/main/specs_tiago.py)
 # Table ()
 
 ## \_\_init\_\_(self, number_table : int, number_places : int)
