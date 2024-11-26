@@ -18,22 +18,25 @@ DIERICKX Simon, CARMO SILVEIRINHA Tiago, CLAREMBAUX Robin.
 ## Cible / Utilisateurs : 
 Pour le public visé, le chef, Gaston, aimerait que ce soit son équipe et lui-même qui depuis le restaurant puisse utiliser l’application en usage interne. 
 
-## Demande fonctionnelle + prioritées : 
+## Demande fonctionnelle + priorités : 
 
 ### Gestion des réservations (très élevée) : 
-Le client aimerait que la gestion des réservations soit la chose la plus importante afin de gérer l’occupation de son restaurant.
+- Le programme permettra de faire des réservations à une date et une heure précise.
+- Le programme pourra tenir au courant quand les tables sont réservées en affichant une table rouge si elle est réservée.
 
 ### Prise de commandes liée aux tables (élevée) : 
-Suivre les commandes des clients et les associer à une table est très importante pour garantir un service fluide.
+- Le programme sera également équipé d'un suivi de commande, c'est-à-dire que toute commande passée sera écrite dans les informations de la table.
+- Le programme permettra l'ajout, la suppression, la modification des données de la commande. 
 
 ### Sauvegarde automatique des données (élevée) : 
 S’assurer que toutes les informations sont régulièrement sauvegardées pour éviter la perte de données.
 
 ### Visualisation en temps réel des tables (moyennement élevé) : 
-Le plan interactif des tables avec indication des réservations en temps réel et indispensable pour la gestion rapide.
+- Le programme pourra afficher en temps et en heure si la table est réservée, par exemple : à 14h la table sera prise donc affichée en rouge.
 
 ### Gestion utilisateurs et des accès (moyennement élevée) : 
-Nécessaire afin de pouvoir gérer des annulations ou des ajouts de réservation.
+- Le programme pourra permettre l'ajout d'un utilisateur qui sera capable de faire différentes actions comme : ajouter un client, supprimer, modifier le client, mais également, voir les réservations, les supprimer, ou modifier et pour terminer et ajouter, supprimer ou modifier une commande de client.
+- Le programme aura également un Administrateur qui sera capable de faire toutes les actions des utilisateurs, mais pourra également ajouter, supprimer ou modifier des utilisateurs.
 
 ### Modification d'interface (faible) : 
 L’utilisateur voudrait pouvoir modifier la disposition de ses tables quand il le souhaite.
@@ -43,10 +46,12 @@ C’est un bonus qui permet d’avoir un aperçu global de l’activité du rest
 
 ## Contraintes : 
 
+Il ne sera pas possible de réserver une table à une heure déjà prise.
+
 L’utilisateur doit pouvoir utiliser l’interface sans internet : 
 Le système doit pouvoir être fonctionnel sans dépendre de la connexion internet du client
 
-Il voudrait que l’utilisation soit simple à utiliser et que tout réagisse vite et bien.
+Il voudrait que l’utilisation soit simple à utiliser et que tout réagisse vite et bien : 
 L’interface ne doit pas être trop lourde et doit aller vite et bien comme une cuisine, tout est à portée de main. 
 
 L’interface soit accessible sur un seul écran : 
