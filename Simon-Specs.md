@@ -1,3 +1,4 @@
+[Lien vers le code des specs](https://github.com/Yolino/2TL2-3/blob/main/Specs_simon.py)
 
 # Client
 
