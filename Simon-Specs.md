@@ -1,51 +1,93 @@
-[Lien vers le code des specs](https://github.com/Yolino/2TL2-3/blob/main/Specs_simon.py)
 
 # Client
 
-## \_\_init_\_\(self, lname:str, fname:str, phone_number:str)
+## __init__(self, nom: str, prenom: str, numeroTelephone: int)
+* **PRE** :  
+   - `nom` et `prenom` sont des chaînes de caractères.  
+   - `numeroTelephone` est un entier représentant le numéro de téléphone du client.  
+* **POST** :  
+   - Crée un objet `Client` avec les attributs `nom`, `prenom`, et `numeroTelephone`.  
+   - L'objet client peut être utilisé pour créer, modifier ou supprimer des réservations.  
 
-* PRE : lname, fname, phone_number sont des chaines de caractères.
-* POST : l'objet Client possède un numéro d'identification et sera un dictionnaire vide contenant les informations personnelles (nom, prénom, numéro de télephone)
+---
 
-## create_client(self, client: dict[str])
+## creerReserv(self, reservation: dict)
+* **PRE** :  
+   - `reservation` est un dictionnaire contenant des informations sur la réservation (date, heure, nombre de personnes, etc.).  
+* **POST** :  
+   - Associe la réservation fournie à ce client.  
+   - Retourne un lien entre le client et sa réservation.  
+* **RAISES** :  
+   - `TypeError` si `reservation` n'est pas un dictionnaire.  
+   - `ValueError` si les données de la réservation sont invalides.  
 
-* PRE : client est un dictionnaire dont les clés sont : "idclient", "lname", "fname", "phone_number" toutes correspondant à une chaine de caractère.
-* POST : Si le client n'existe pas, la fonction create_client() est initialisée à vide. S'il manque une information, elle sera laissée à vide. Retourne client.
-* RAISES : ValueError si le client existe déjà. TypeError si client n'est pas un dictionnaire ou si ses valeurs ne sont pas de type chaîne de caractères.
+---
 
-## remove_client(self, client: dict[str])
+## supprimerReserv(self)  
+* **PRE** :  
+   - Aucune précondition spécifique.  
+* **POST** :  
+   - Supprime la réservation associée à ce client.  
+   - Si aucune réservation n'est associée, aucun effet.  
+* **RAISES** :  
+   - Aucun.  
 
-* PRE : client est un dictionnaire dont les clés sont : "idclient", "lname", "fname", "phone_number" toutes correspondant à une chaine de caractère.
-* POST : Permet la suppression du client
-* RAISES : ValueError si le client n'existe pas dans la base de données. TypeError si client n'est pas un dictionnaire avec les clés et types attendus.
+---
 
-## modify_reserv(self, client: dict[str])
-* PRE : client est un dictionnaire dont les clés sont : "idclient", "lname", "fname", "phone_number" toutes correspondant à une chaine de caractère.
-* POST : Retourne la modification du client, comme l'ajout d'un numéro de téléphone. Si le client n'existe pas, la fonction create_client() est alors appelé et les informations fournies permettront la création d'un client.
-* RAISES : ValueError si le client n'existe pas. TypeError si client n'est pas un dictionnaire ou si une modification est d'un type inattendu (ex : un entier pour le numéro de téléphone).
+## modifierReserv(self, nouvelle_reservation: dict)
+* **PRE** :  
+   - `nouvelle_reservation` est un dictionnaire contenant les nouvelles informations de la réservation.  
+* **POST** :  
+   - Met à jour les informations de la réservation associée au client.  
+   - Si aucune réservation n'est associée, une nouvelle réservation est créée.  
+* **RAISES** :  
+   - `TypeError` si `nouvelle_reservation` n'est pas un dictionnaire.  
+   - `ValueError` si les données de la nouvelle réservation sont invalides.  
 
+---
 
+# Reservation
 
-# Reservation 
+## __init__(self, date: date, nbrePersonne: int, heure: int, statut: str)  
+* **PRE** :  
+   - `date` est un objet de type `date`.  
+   - `nbrePersonne` est un entier représentant le nombre de personnes.  
+   - `heure` est un entier représentant l'heure de la réservation (format 24h).  
+   - `statut` est une chaîne indiquant l'état de la réservation (ex : "confirmée", "annulée").  
+* **POST** :  
+   - Crée un objet `Reservation` avec les attributs fournis.  
+   - Permet de gérer la confirmation, l'annulation ou la modification de la réservation.  
 
-## \_\_init_\_\(self, date: date, nbrepeople: int, hours: int, statut: bool, client: dict[str]):
-* PRE : date est au format date, nbrePeople et hours sont des entiers, statut un booléen et client le dictionnaire d'information du client
-* POST : L'objet réservation, possède un numéro d'identification et sera un dictionnaire vide qui contiendra les informations suivantes : date de réservation, nombre de personnes présentent, l'heure de réservation, statut de la table (libre ou non) et les informations du client.
+---
 
-## confirm(self, table: Tables.number_table: int):
+## confirmer(self)  
+* **PRE** :  
+   - La réservation existe et son statut peut être modifié.  
+* **POST** :  
+   - Met à jour le statut de la réservation à `"confirmée"`.  
+* **RAISES** :  
+   - Aucun.  
 
-* PRE : réservation est un dictionnaire vide dont les clés sont : idtable, date, nbrepeople, hours, statut, table et les informations du client sous format de dictionnaire.
-* POST : Retourne la table complète avec les informations du client et celles supplémentaire. Si la table n'est pas créée, la fonction create_table dans la classe Table est appelée afin de créer une table et poursuivre la réservation.
-* RAISES : ValueError si la table n'existe pas. TypeError si table n'est pas un entier. ValueError si le client n'existe pas. 
+---
 
-## cancel(self, table: Tables.number_table: int):
+## annuler(self)  
+* **PRE** :  
+   - La réservation existe et son statut peut être modifié.  
+* **POST** :  
+   - Met à jour le statut de la réservation à `"annulée"`.  
+* **RAISES** :  
+   - Aucun.  
 
-* PRE : réservation est un dictionnaire vide dont les clés sont : idtable, date, nbrepeople, hours, statut, table et les informations du client sous format de dictionnaire.
-* POST : Permet la suppression de la réservation à la table en fonction de son id.
-* RAISES : ValueError si la table ou le client n'existe pas. TypeError si table n'est pas un entier.
+---
 
-## modify(self, table: Tables.number_table: int):
-
-* PRE : réservation est un dictionnaire vide dont les clés sont : idtable, date, nbrepeople, hours, statut, table et les informations du client sous format de dictionnaire.
-* POST : Permet la modification de données de la table grâce à son id. Et ensuite met à jour dans le fichier JSON avec les informations changées.
-* RAISES : TypeError si les données sont d'un type incorrect (ex : chaîne pour l'heure), ou si table n'est pas un entier. ValueError si la table ou le client n'existe pas.
+## modifier(self, date: date = None, nbrePersonne: int = None, heure: int = None, statut: str = None)  
+* **PRE** :  
+   - `date` est un objet de type `date`.  
+   - `nbrePersonne` est un entier représentant le nombre de personnes.  
+   - `heure` est un entier représentant l'heure de la réservation.  
+   - `statut` est une chaîne indiquant le nouveau statut de la réservation.  
+* **POST** :  
+   - Met à jour les informations de la réservation en fonction des paramètres fournis.  
+* **RAISES** :  
+   - `TypeError` si un paramètre est d'un type incorrect.  
+   - `ValueError` si les nouvelles données sont invalides.  
