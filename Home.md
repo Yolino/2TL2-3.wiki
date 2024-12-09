@@ -83,5 +83,6 @@ Pour finir, le fichier JSON sera mis à jour.
 https://chatgpt.com/share/67115ba4-abb0-8007-9176-bf9aa2eb355e
 
 ## Diagramme UML:
-![Classe UML](https://github.com/user-attachments/assets/624a1587-bd24-4739-9960-a5ce7e87f6ac)
+
+![Classe UML](https://github.com/user-attachments/assets/b2e55628-85c9-4c84-815f-1ad0c3742e8a)
 
