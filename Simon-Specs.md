@@ -81,7 +81,7 @@
 
 ---
 
-## modifier(self, date: date = None, nbrePersonne: int = None, heure: int = None, statut: str = None)  
+## modifier(self, date: date, nbrePersonne: int, heure: int, statut: str)  
 * **PRE** :  
    - `date` est un objet de type `date`.  
    - `nbrePersonne` est un entier représentant le nombre de personnes.  
