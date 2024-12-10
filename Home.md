@@ -84,5 +84,7 @@ https://chatgpt.com/share/67115ba4-abb0-8007-9176-bf9aa2eb355e
 
 ## Diagramme UML:
 
-![Classe UML](https://github.com/user-attachments/assets/b2e55628-85c9-4c84-815f-1ad0c3742e8a)
+![Classe UML (1)](https://github.com/user-attachments/assets/bfbeff44-8775-4681-a2ec-d135761ca83c)
+
+
 
