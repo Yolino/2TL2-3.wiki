@@ -2,17 +2,17 @@
 
 # Client
 
-## __init__(self, nom: str, prenom: str, numeroTelephone: int)
+## __init__(self, nom: str, prenom: str, numero_telephone: int)
 * **PRE** :  
    - `nom` et `prenom` sont des chaînes de caractères.  
    - `numeroTelephone` est un entier représentant le numéro de téléphone du client.  
 * **POST** :  
-   - Crée un objet `Client` avec les attributs `nom`, `prenom`, et `numeroTelephone`.  
+   - Crée un objet `Client` avec les attributs `nom`, `prenom`, et `numero_telephone`.  
    - L'objet client peut être utilisé pour créer, modifier ou supprimer des réservations.  
 
 ---
 
-## creerReserv(self, reservation: dict)
+## creer_reserv(self, reservation: dict)
 * **PRE** :  
    - `reservation` est un dictionnaire contenant des informations sur la réservation (date, heure, nombre de personnes, etc.).  
 * **POST** :  
@@ -24,7 +24,7 @@
 
 ---
 
-## supprimerReserv(self)  
+## supprimer_reserv(self)  
 * **PRE** :  
    - Aucune précondition spécifique.  
 * **POST** :  
@@ -35,7 +35,7 @@
 
 ---
 
-## modifierReserv(self, nouvelle_reservation: dict)
+## modifier_reserv(self, nouvelle_reservation: dict)
 * **PRE** :  
    - `nouvelle_reservation` est un dictionnaire contenant les nouvelles informations de la réservation.  
 * **POST** :  
@@ -49,10 +49,10 @@
 
 # Reservation
 
-## __init__(self, date: date, nbrePersonne: int, heure: int, statut: str)  
+## __init__(self, date: date, nbre_personne: int, heure: int, statut: str)  
 * **PRE** :  
    - `date` est un objet de type `date`.  
-   - `nbrePersonne` est un entier représentant le nombre de personnes.  
+   - `nbre_personne` est un entier représentant le nombre de personnes.  
    - `heure` est un entier représentant l'heure de la réservation (format 24h).  
    - `statut` est une chaîne indiquant l'état de la réservation (ex : "confirmée", "annulée").  
 * **POST** :  
@@ -81,10 +81,10 @@
 
 ---
 
-## modifier(self, date: date, nbrePersonne: int, heure: int, statut: str)  
+## modifier(self, date: date, nbre_personne: int, heure: int, statut: str)  
 * **PRE** :  
    - `date` est un objet de type `date`.  
-   - `nbrePersonne` est un entier représentant le nombre de personnes.  
+   - `nbre_personne` est un entier représentant le nombre de personnes.  
    - `heure` est un entier représentant l'heure de la réservation.  
    - `statut` est une chaîne indiquant le nouveau statut de la réservation.  
 * **POST** :  
