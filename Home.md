@@ -86,5 +86,16 @@ https://chatgpt.com/share/67115ba4-abb0-8007-9176-bf9aa2eb355e
 
 ![Classe UML (1)](https://github.com/user-attachments/assets/bfbeff44-8775-4681-a2ec-d135761ca83c)
 
+* Customer : Gère les informations des clients (nom, téléphone) et leur création, modification ou suppression.
 
+* Reservation : Permet de gérer les réservations (date, nombre de personnes, état) et de les confirmer, annuler ou modifier.
 
+* Restaurant : Représente le restaurant, avec son nom, son nombre de places et la gestion des tables ou des paramètres administratifs.
+
+* Table : Modélise les tables (numéro, capacité, disponibilité) et leur création ou suppression.
+
+* Waiter : Représente les serveurs, qui prennent et gèrent les commandes.
+
+* Order : Gère les commandes des clients, incluant l’ajout, la suppression ou la modification des plats.
+
+* Dish : Représente les plats disponibles, avec leur nom et leur prix.
