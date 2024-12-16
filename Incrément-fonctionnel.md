@@ -12,8 +12,6 @@
 
 * PY1.2-OO:
 
-[Lien vers le code](https://github.com/Yolino/2TL2-3/blob/main/Projet_restaurant/restaurant.py)
-
 Comme vous pouvez le constater, le code a été construit en utilisant les principes d'OO (avec l'utilisation de classes et d'objects).
 
 ![a6z4f6az4f](https://github.com/user-attachments/assets/91ffda76-6ab4-4aef-ad65-1e4ea472c090)
@@ -21,13 +19,15 @@ Comme vous pouvez le constater, le code a été construit en utilisant les princ
  
 * PY1.3-clean-code:
 
-
+Le code suit les principes de "clean code" : chaque fonction a une responsabilité unique, les noms de variables sont explicites, et les blocs de code sont bien structurés.
 
 * PY1.7-GUI:
+Nous avons créé une interface graphique(qui ne supporte pas l'implémentation final de notre code) afin de pouvoir valider cette compétence.
 
 ![gui](https://github.com/user-attachments/assets/e0897faf-c7e4-4630-89d6-beae94e8abe0)
 
 * PY1.6-shell:
+Le projet inclut une interface terminale où les utilisateurs peuvent interagir avec l'application via des commandes. Cette interface supporte l'impémentation final de notre code.
 
 ![shell](https://github.com/user-attachments/assets/1205ba9d-053d-4d91-9df9-4f884538f01b)
 
@@ -36,9 +36,13 @@ Comme vous pouvez le constater, le code a été construit en utilisant les princ
 
 * PROJ.2-team:
 
+L’équipe a collaboré efficacement en partageant les tâches de manière claire. 
+
 ![contributeur](https://github.com/user-attachments/assets/6d4e1081-b42f-4be5-bb49-8ea3affaf204)
 
 * Proj.3-git:
+
+Git a été utilisé pour organiser le travail et éviter les conflits. 
 
 ![git](https://github.com/user-attachments/assets/eab7df61-af5a-4ab2-80de-389da84ac119)
 
@@ -46,9 +50,13 @@ Comme vous pouvez le constater, le code a été construit en utilisant les princ
 
 * IMPLEM.1-OO:
 
+L’application a été développée en respectant une spécification décrivant les rôles des différentes classes.
+
 ![implemOO](https://github.com/user-attachments/assets/a579c966-f467-449a-95f4-3ec4cfabae73)
 
 * IMPLEM.2-excep:
+
+Des blocs try/except sont utilisés pour gérer les erreurs courantes, comme une commande invalide ou une table inexistante.
 
 ![implemExept](https://github.com/user-attachments/assets/3dca1cd5-76ca-4141-89b7-f42d3cd66335)
 
