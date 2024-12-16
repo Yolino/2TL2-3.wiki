@@ -22,11 +22,13 @@ Comme vous pouvez le constater, le code a été construit en utilisant les princ
 Le code suit les principes de "clean code" : chaque fonction a une responsabilité unique, les noms de variables sont explicites, et les blocs de code sont bien structurés.
 
 * PY1.7-GUI:
+
 Nous avons créé une interface graphique(qui ne supporte pas l'implémentation final de notre code) afin de pouvoir valider cette compétence.
 
 ![gui](https://github.com/user-attachments/assets/e0897faf-c7e4-4630-89d6-beae94e8abe0)
 
 * PY1.6-shell:
+
 Le projet inclut une interface terminale où les utilisateurs peuvent interagir avec l'application via des commandes. Cette interface supporte l'impémentation final de notre code.
 
 ![shell](https://github.com/user-attachments/assets/1205ba9d-053d-4d91-9df9-4f884538f01b)
